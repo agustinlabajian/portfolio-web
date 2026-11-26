@@ -132,6 +132,8 @@ const i18n = {
     profOdeonCat: 'Cultural',
     profOdeonStudio: 'AVSA Arquitectura S.R.L.',
 
+    acadCuencaTitle: 'Museo de la Cuenca del Plata',
+    acadCuencaCat: 'Proyecto Arquitectónico - Jury',
     acad3Title: 'Centro Cultural Lobos',
     acad3Cat: 'Arquitectura III – Jury',
     acad5Title: 'Restaurante',
@@ -277,6 +279,8 @@ const i18n = {
     profOdeonCat: 'Cultural',
     profOdeonStudio: 'AVSA Arquitectura S.R.L.',
 
+    acadCuencaTitle: 'Río de la Plata Basin Museum',
+    acadCuencaCat: 'Architectural Design Thesis - Jury',
     acad3Title: 'Lobos Cultural Center',
     acad3Cat: 'Architecture III – Jury',
     acad5Title: 'Restaurant',
@@ -1357,6 +1361,197 @@ const projectsData = [
   },
 
   // PROYECTOS ACADÉMICOS
+  {
+    id: 'acad-cuenca',
+    title_ES: 'Museo de la Cuenca del Plata',
+    title_EN: 'Río de la Plata Basin Museum',
+    category_ES: 'Proyecto Arquitectónico - Jury',
+    category_EN: 'Architectural Design Thesis - Jury',
+    year: '2026',
+    role_ES: 'Cátedra Taller Nación',
+    role_EN: 'Taller Nación Studio',
+    desc_ES: 'El Museo Cuenca del Plata consolida una pieza cívica frente al Río de la Plata, articulando La Boca y Dock Sud mediante una tectónica ligera de estructura metálica, bóvedas de ladrillo y paisaje ribereño autóctono.',
+    desc_EN: 'The Museo Cuenca del Plata consolidates a civic landmark facing the Río de la Plata, bridging La Boca and Dock Sud through a lightweight tectonic of steel framing, brick vaults, and native riparian landscaping.',
+    heroImage: 'assets/proyectos academicos/museo cuenca del plata/00_portada.webp',
+    gallery: [
+      'assets/proyectos academicos/museo cuenca del plata/01.webp',
+      'assets/proyectos academicos/museo cuenca del plata/02.webp',
+      'assets/proyectos academicos/museo cuenca del plata/03.webp',
+      'assets/proyectos academicos/museo cuenca del plata/04.webp',
+      'assets/proyectos academicos/museo cuenca del plata/05.webp',
+      'assets/proyectos academicos/museo cuenca del plata/06.webp',
+      'assets/proyectos academicos/museo cuenca del plata/07.webp',
+      'assets/proyectos academicos/museo cuenca del plata/08.webp',
+      'assets/proyectos academicos/museo cuenca del plata/09.webp',
+      'assets/proyectos academicos/museo cuenca del plata/10.webp',
+      'assets/proyectos academicos/museo cuenca del plata/11.webp',
+      'assets/proyectos academicos/museo cuenca del plata/12.webp',
+      'assets/proyectos academicos/museo cuenca del plata/13.webp',
+      'assets/proyectos academicos/museo cuenca del plata/14.webp',
+      'assets/proyectos academicos/museo cuenca del plata/15.webp',
+      'assets/proyectos academicos/museo cuenca del plata/16.webp',
+      'assets/proyectos academicos/museo cuenca del plata/17.webp',
+      'assets/proyectos academicos/museo cuenca del plata/18.webp',
+      'assets/proyectos academicos/museo cuenca del plata/19.webp',
+      'assets/proyectos academicos/museo cuenca del plata/20.webp',
+      'assets/proyectos academicos/museo cuenca del plata/21.webp',
+      'assets/proyectos academicos/museo cuenca del plata/22.webp',
+      'assets/proyectos academicos/museo cuenca del plata/23.webp',
+      'assets/proyectos academicos/museo cuenca del plata/24.webp'
+    ],
+    customBody_ES: `
+      <div class="pm-sheets-stack">
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/01.webp" alt="Museo de la Cuenca del Plata - 01">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/02.webp" alt="Museo de la Cuenca del Plata - 02">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/03.webp" alt="Museo de la Cuenca del Plata - 03">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/04.webp" alt="Museo de la Cuenca del Plata - 04">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/05.webp" alt="Museo de la Cuenca del Plata - 05">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/06.webp" alt="Museo de la Cuenca del Plata - 06">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/07.webp" alt="Museo de la Cuenca del Plata - 07">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/08.webp" alt="Museo de la Cuenca del Plata - 08">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/09.webp" alt="Museo de la Cuenca del Plata - 09">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/10.webp" alt="Museo de la Cuenca del Plata - 10">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/11.webp" alt="Museo de la Cuenca del Plata - 11">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/12.webp" alt="Museo de la Cuenca del Plata - 12">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/13.webp" alt="Museo de la Cuenca del Plata - 13">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/14.webp" alt="Museo de la Cuenca del Plata - 14">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/15.webp" alt="Museo de la Cuenca del Plata - 15">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/16.webp" alt="Museo de la Cuenca del Plata - 16">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/17.webp" alt="Museo de la Cuenca del Plata - 17">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/18.webp" alt="Museo de la Cuenca del Plata - 18">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/19.webp" alt="Museo de la Cuenca del Plata - 19">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/20.webp" alt="Museo de la Cuenca del Plata - 20">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/21.webp" alt="Museo de la Cuenca del Plata - 21">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/22.webp" alt="Museo de la Cuenca del Plata - 22">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/23.webp" alt="Museo de la Cuenca del Plata - 23">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/24.webp" alt="Museo de la Cuenca del Plata - 24">
+        </div>
+      </div>
+    `,
+    customBody_EN: `
+      <div class="pm-sheets-stack">
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/01.webp" alt="Río de la Plata Basin Museum - 01">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/02.webp" alt="Río de la Plata Basin Museum - 02">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/03.webp" alt="Río de la Plata Basin Museum - 03">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/04.webp" alt="Río de la Plata Basin Museum - 04">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/05.webp" alt="Río de la Plata Basin Museum - 05">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/06.webp" alt="Río de la Plata Basin Museum - 06">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/07.webp" alt="Río de la Plata Basin Museum - 07">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/08.webp" alt="Río de la Plata Basin Museum - 08">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/09.webp" alt="Río de la Plata Basin Museum - 09">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/10.webp" alt="Río de la Plata Basin Museum - 10">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/11.webp" alt="Río de la Plata Basin Museum - 11">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/12.webp" alt="Río de la Plata Basin Museum - 12">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/13.webp" alt="Río de la Plata Basin Museum - 13">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/14.webp" alt="Río de la Plata Basin Museum - 14">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/15.webp" alt="Río de la Plata Basin Museum - 15">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/16.webp" alt="Río de la Plata Basin Museum - 16">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/17.webp" alt="Río de la Plata Basin Museum - 17">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/18.webp" alt="Río de la Plata Basin Museum - 18">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/19.webp" alt="Río de la Plata Basin Museum - 19">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/20.webp" alt="Río de la Plata Basin Museum - 20">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/21.webp" alt="Río de la Plata Basin Museum - 21">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/22.webp" alt="Río de la Plata Basin Museum - 22">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/23.webp" alt="Río de la Plata Basin Museum - 23">
+        </div>
+        <div class="pm-sheet-item">
+          <img class="pm-sheet-img" src="assets/proyectos academicos/museo cuenca del plata/24.webp" alt="Río de la Plata Basin Museum - 24">
+        </div>
+      </div>
+    `
+  },
   {
     id: 'acad-1',
     title_ES: 'Espesores de Coexistencia',
@@ -3679,6 +3874,7 @@ const ALL_PROJECTS_LIST = [
   { id: 'prof-hiba', type: 'prof', title: 'HIBA Academy Bay Area', sub: 'CA architects', img: 'assets/trabajos profesionales/hiba academy bay area/00_portada.webp' },
   { id: 'prof-issf', type: 'prof', title: 'International School of San Francisco', sub: 'CA architects', img: 'assets/trabajos profesionales/international school of san francisco/00_portada.webp' },
   { id: 'prof-odeon', type: 'prof', title: 'Teatro Odeón', sub: 'AVSA Arquitectura S.R.L.', img: 'assets/trabajos profesionales/teatro odeon/00_portada.webp' },
+  { id: 'acad-cuenca', type: 'acad', title: 'Museo de la Cuenca del Plata', sub: 'Proyecto Arquitectónico - Jury', img: 'assets/proyectos academicos/museo cuenca del plata/00_portada.webp' },
   { id: 'acad-1', type: 'acad', title: 'Espesores de Coexistencia', sub: 'Proyecto Urbano', img: 'assets/proyectos academicos/espesores de coexistencia/00_portada.webp' },
   { id: 'acad-2', type: 'acad', title: 'Parque Metropolitano Tecnológico', sub: 'Arquitectura IV', img: 'assets/proyectos academicos/parque metropolitano tecnologico/00_portada.webp' },
   { id: 'acad-3', type: 'acad', title: 'Centro Cultural Lobos', sub: 'Arquitectura III – Jury', img: 'assets/proyectos academicos/centro cultural lobos/00_portada.webp' },

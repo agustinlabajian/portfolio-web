@@ -1409,6 +1409,14 @@ img[src*="odeon"],
 }
 
 /* FONDOS ESPECÍFICOS DE COLOR ACADÉMICOS */
+#acad-cuenca .card-category { /* Museo de la Cuenca del Plata */
+  background: rgba(70, 115, 138, 0.62) !important;
+  backdrop-filter: blur(18px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(180%) !important;
+  border-color: rgba(255, 255, 255, 0.32) !important;
+  color: #ffffff !important;
+}
+
 #acad-3 .card-category { /* Centro Cultural Lobos */
   background: rgba(192, 80, 72, 0.62) !important;
   backdrop-filter: blur(18px) saturate(180%) !important;
@@ -1453,6 +1461,11 @@ body.dark-mode #prof-issf .card-category {
 
 body.dark-mode #prof-odeon .card-category {
   background: rgba(222, 158, 48, 0.65) !important;
+  color: #ffffff !important;
+}
+
+body.dark-mode #acad-cuenca .card-category {
+  background: rgba(70, 115, 138, 0.65) !important;
   color: #ffffff !important;
 }
 
@@ -3066,6 +3079,13 @@ body.dark-mode .grid-card-title {
 #grid-prof-odeon:hover .grid-card-title,
 .grid-card-item[onclick*="prof-odeon"]:hover .grid-card-title {
   color: #de9e30 !important;
+}
+
+/* Museo de la Cuenca del Plata (#46738a) */
+.grid-card-item[data-id="acad-cuenca"]:hover .grid-card-title,
+#grid-acad-cuenca:hover .grid-card-title,
+.grid-card-item[onclick*="acad-cuenca"]:hover .grid-card-title {
+  color: #46738a !important;
 }
 
 /* 4. Espesores de Coexistencia (#b34754) */
