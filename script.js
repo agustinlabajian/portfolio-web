@@ -18,7 +18,7 @@ const i18n = {
   ES: {
     darkModeDark: 'Modo Oscuro',
     darkModeLight: 'Modo Claro',
-    homeSub: 'Estudiante avanzado de Arquitectura | FADU-UBA',
+    homeSub: 'Arquitecto FADU-UBA',
     homeQuote: '“Incluso un ladrillo quiere ser algo.”',
     homeQuoteAuthor: 'Louis Kahn, Arquitecto',
     
@@ -59,18 +59,18 @@ const i18n = {
     pmNextText: 'Siguiente Proyecto',
 
     // CV EXACT SPANISH TRANSLATIONS FROM PDF
-    cvRoleTitle: 'MAESTRO MAYOR DE OBRAS',
-    cvBio: 'Estudiante avanzado de Arquitectura (FADU–UBA) y Maestro Mayor de Obras, con experiencia en modelado BIM y documentación técnica en estudios nacionales e internacionales. Manejo avanzado de Revit y fuerte interés en el área de proyecto y representación arquitectónica.',
+    cvRoleTitle: 'Arquitecto',
+    cvBio: 'Arquitecto (FADU-UBA), con experiencia en modelado BIM y documentación técnica en estudios nacionales e internacionales. Manejo avanzado de Revit y fuerte interés en el área de proyecto y representación arquitectónica.',
     cvContactHead: 'INFORMACIÓN DE CONTACTO',
     cvEmailLabel: 'Correo electrónico',
     cvPhoneLabel: 'Teléfono',
     cvLocationLabel: 'Dirección',
     cvEduHead: 'Educación',
     cvEdu1Degree: 'Arquitectura',
-    cvEdu1Status: '— en curso (2 materias pendientes)',
+    cvEdu1Status: '',
     cvEdu1School: 'Universidad de Buenos Aires',
     cvEdu1Faculty: 'Facultad de Arquitectura, Diseño y Urbanismo',
-    cvEduItem1Date: '2021 – act',
+    cvEduItem1Date: '2021 – 2026',
     cvEduItem2Role: 'Maestro Mayor de Obras',
     cvEdu2Level: 'Escuela Secundaria Técnica',
     cvEdu2School: 'Instituto Tecnológico San Bonifacio',
@@ -163,7 +163,7 @@ const i18n = {
   EN: {
     darkModeDark: 'Dark Mode',
     darkModeLight: 'Light Mode',
-    homeSub: 'Advanced Architecture Student | FADU-UBA',
+    homeSub: 'Architect FADU-UBA',
     homeQuote: '“Even a brick wants to be something.”',
     homeQuoteAuthor: 'Louis Kahn, Architect',
 
@@ -204,18 +204,18 @@ const i18n = {
     pmNextText: 'Next Project',
 
     // CV EXACT ENGLISH TRANSLATIONS FROM PDF
-    cvRoleTitle: 'CERTIFIED BUILDING TECHNICIAN',
-    cvBio: 'Advanced Architecture student (FADU-UBA) and Certified Building Technician (Maestro Mayor de Obras) with hands-on experience in BIM modeling and technical documentation for both domestic and international studios. Advanced proficiency in Revit, with a strong focus and interest in architectural design, project development, and representation.',
+    cvRoleTitle: 'Architect',
+    cvBio: 'Architect (FADU-UBA) with hands-on experience in BIM modeling and technical documentation for both domestic and international studios. Advanced proficiency in Revit, with a strong focus and interest in architectural design, project development, and representation.',
     cvContactHead: 'CONTACT INFORMATION',
     cvEmailLabel: 'Email',
     cvPhoneLabel: 'Phone',
     cvLocationLabel: 'Location',
     cvEduHead: 'Education',
-    cvEdu1Degree: 'Architecture',
-    cvEdu1Status: '— in progress (2 courses remaining)',
+    cvEdu1Degree: 'Degree in Architecture',
+    cvEdu1Status: '',
     cvEdu1School: 'Universidad de Buenos Aires',
     cvEdu1Faculty: 'Faculty of Architecture, Design and Urbanism',
-    cvEduItem1Date: '2021 – present',
+    cvEduItem1Date: '2021 – 2026',
     cvEduItem2Role: 'Certified Building Technician',
     cvEdu2Level: 'Technical High School',
     cvEdu2School: 'Instituto Tecnológico San Bonifacio',
@@ -2428,8 +2428,8 @@ function renderHomeSubtitle(isIntro = false) {
   if (!el) return;
   const isES = currentLang === 'ES';
   const text = isES 
-    ? (i18n.ES.homeSub || 'Estudiante avanzado de Arquitectura | FADU-UBA')
-    : (i18n.EN.homeSub || 'Advanced Architecture Student | FADU-UBA');
+    ? (i18n.ES.homeSub || 'Arquitecto FADU-UBA')
+    : (i18n.EN.homeSub || 'Architect FADU-UBA');
 
   let html = '';
   let delay = 0.10;
